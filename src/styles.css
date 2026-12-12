@@ -19,7 +19,6 @@ body {
   min-height: 100vh;
 }
 
-/* Subtle selection */
 ::selection {
   background: rgba(16, 185, 129, 0.25);
 }

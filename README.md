@@ -34,8 +34,7 @@ npm run build
 
 - React 19
 - Vite
-- Nitro (Vercel preset)
-- TanStack Router / Start
+- React Router
 - Tailwind CSS
 - Zustand
 
